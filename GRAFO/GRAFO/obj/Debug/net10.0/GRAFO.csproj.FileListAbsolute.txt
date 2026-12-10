@@ -1,0 +1,16 @@
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\bin\Debug\net10.0\GRAFO.exe
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\bin\Debug\net10.0\GRAFO.deps.json
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\bin\Debug\net10.0\GRAFO.runtimeconfig.json
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\bin\Debug\net10.0\GRAFO.runtimeconfig.dev.json
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\bin\Debug\net10.0\GRAFO.dll
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\bin\Debug\net10.0\GRAFO.pdb
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\obj\Debug\net10.0\GRAFO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\obj\Debug\net10.0\GRAFO.AssemblyInfoInputs.cache
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\obj\Debug\net10.0\GRAFO.AssemblyInfo.cs
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\obj\Debug\net10.0\GRAFO.csproj.CoreCompileInputs.cache
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\obj\Debug\net10.0\GRAFO.dll
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\obj\Debug\net10.0\refint\GRAFO.dll
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\obj\Debug\net10.0\GRAFO.pdb
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\obj\Debug\net10.0\GRAFO.genruntimeconfig.cache
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\obj\Debug\net10.0\ref\GRAFO.dll
+C:\Users\fatim\OneDrive\Escritorio\Examen unidad 4\GRAFO\GRAFO\obj\Debug\net10.0\GRAFO.csproj.Up2Date
